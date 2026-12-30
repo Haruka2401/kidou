@@ -1,2 +1,2 @@
 # kidou
-Kidou（起動）— app de packs: elige un pack y se abre solo el juego, su playlist y el navegador
+Kidou（起動）— App De Packs: Crea tus propios packs de aplicaciones y webs, para poder abrir todo lo que uses a diario en un solo click.
