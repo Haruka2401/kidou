@@ -1,5 +1,7 @@
 # Kidou（起動）
 
+<p align="center"><img src="logo.png" alt="Logo de Kidou" width="180"></p>
+
 **Elige un pack y se abre todo solo: el juego, su playlist y el navegador.**
 
 Kidou es una app de escritorio para lanzar tu sesión completa con un clic. En vez de abrir el juego, buscar la playlist y abrir las webs que siempre miras, guardas todo eso como un *pack* y lo lanzas desde una tarjeta.
@@ -46,6 +48,8 @@ En VS Code: abre la carpeta `Versión 1`, añade el `.jar` de FlatLaf a las depe
 ```
 kidou/
 ├── README.md        este archivo
+├── logo.png         logo de Kidou
+├── kidou-final.ico  icono del ejecutable
 └── Versión 1/
     └── src/
         ├── App.java       ventana, packs, formulario y lanzamiento
