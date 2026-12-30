@@ -67,6 +67,10 @@ Cada versión de la app vive en su carpeta (`Versión 1`, `Versión 2`, …) par
 - [ ] Exportar e importar packs
 - [ ] Instalador (.exe / .dmg) y releases en GitHub
 
+## Diario de proceso
+
+Cómo se construyó Kidou, decisión a decisión y error a error: [DIARIO.md](DIARIO.md).
+
 ## Autor
 
 Hecho por [Jordi Castro](https://github.com/Haruka2401), estudiante de DAM, como parte de una serie de apps propias para usar a diario y publicar en GitHub.
